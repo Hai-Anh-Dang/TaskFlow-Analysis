@@ -4,8 +4,6 @@ TaskFlow is a fictional productivity product with Free and Pro plans on Web, iOS
 
 Recorded activity remained widespread while successful product use weakened. Registrations slowed, and the Pro subscriber base contracted after May as new and returning Pro subscriptions weakened while exits continued. Pricing, perceived value, workflow design and checkout warrant investigation. The causes of decline and the benefits of any intervention remain unproven.
 
-**Interactive dashboard:** [View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTdjZTU2MGItOTg5Yy00M2ViLWIzOGItZmFlN2QyNmQyZTZmIiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9&pageName=dc71aa5d5ce7497809ea)
-
 ## Business scenario
 
 TaskFlow’s manager viewed the product’s first two years, 2023 and 2024, as successful and wanted to scale the business. Setbacks in the third year, 2025, prompted the manager to reassess whether the product was ready for further growth.
