@@ -2,8 +2,6 @@
 
 TaskFlow is a fictional personal productivity product.
 
-**Interactive dashboard:** [View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTdjZTU2MGItOTg5Yy00M2ViLWIzOGItZmFlN2QyNmQyZTZmIiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9&pageName=dc71aa5d5ce7497809ea)
-
 ## 1. Executive summary and decisions requested
 
 TaskFlow's useful product engagement weakened during 2025 while many users continued to record activity. The paid base contracted after May, registrations ended below the previous year's normal level, and selected review ratings fell. The investigation concentrates on two leading explanations: the Pro price increase and its perceived value, and system design friction in everyday workflows and checkout. These are explanations to investigate; the synthetic observational evidence does not establish root causes. The cause of the registration decline remains unresolved.
